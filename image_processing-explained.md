@@ -1,15 +1,28 @@
 # Image_processing
 
-In this wiki we are going to explain the code that is used, and the theory behind the used vision solutions. The actual code can be found on: [image_processing code](https://github.com/RoboHubEindhoven/suii_image_processing/tree/master/src)
+In this wiki we are going to explain the code that is used, and the theory behind the used vision solutions. The actual code can be found on: [image_processing code](https://github.com/RoboHubEindhoven/suii_image_processing/tree/master/src). Image processing only makes use of python scripts. This enables the possibily to integrate this solution en every enviromant which support python scripts and we are not depending on using ROS!
 
 ## The code design
 
 For design our software we made a class diagram as shown below:
 
-![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing(1).jpg)
+![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing.jpg)
 _**fig 1:** image_processing_class_design_
 
-As you can see we use to classes, 
+As you can see we use to classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script 
+post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing.
+
+## post_processing_v2.py
+
+This python script is only used to use post_processing_v2.py without the need of the rest of the Suii! This makes sure that you can use this piece of software on it's own and is easily integrateble in other systems. 
+
+In the class PostProcessingTest we are only using two methods, __init__ and postprocessing_test. 
+
+### __init__
+__init__ is used to call the method postprocessing_test and create a object of type PostProcessing. This type is a method from the python script post_processing_v2.py. 
+
+### postprocessing_test
+In this method we configure and open the video stream from the BlasterX Senz3D camera. After this we call the three methods from 
 
 
 
