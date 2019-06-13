@@ -6,6 +6,6 @@ In this wiki we are going to explain the code that is used, and the theory behin
 
 For design our software we made a class diagram as shown below:
 ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing(1).jpg)
-_image_processing_class_design_
+_fig 1: image_processing_class_design_
 
 
