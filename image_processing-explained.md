@@ -49,5 +49,13 @@ This method can be called to return the list containing the data object location
 ### reset_view:
 This method can be called to clear this object list.
 
+### get_filter_vals:
+In this method we are comparing the requested object name with different lists. These lists are created to determine which values will be used for filtering the given image. Due to the fact that we have different colored objects and process an RGB image, different values where necessary to have a stable vision solution. These filter values will be returned.
+
+### filter_img:
+In this method we are undistorting, blurring, grayscaling an image. The grayscaled image will than be used to determine all the edges of the grayscaled image using the canny edge detection. 
+**undistort:** this function will transform the image to compensate for lens distortion, meaning that we can have more accurate result all over the scanned area. Before u can use the undistort function, you need to calibrate the camera. This is explained in **_point to camera_calibration wiki_**. This will output the necessary output matrixes needed to undistort the image. 
+
+
 
 
