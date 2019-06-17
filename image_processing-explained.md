@@ -1,6 +1,6 @@
 # Image_processing
 
-In this wiki we are going to explain the code that is used, and the theory behind the used vision solutions. The actual code can be found on: [image_processing code](https://github.com/RoboHubEindhoven/suii_image_processing/tree/master/src). Image processing only makes use of python scripts. This enables the possibily to integrate this solution en every enviromant which support python scripts and we are not depending on using ROS!
+In this wiki we are going to explain the code that is used, and the theory behind the used vision solutions. The actual code can be found on: [image_processing code](https://github.com/RoboHubEindhoven/suii_image_processing/tree/master/src). Image processing only makes use of python scripts. This enables the possibility to integrate this solution en every environment which supports python scripts and we are not depending on using ROS!
 
 ## The code design
 
@@ -9,8 +9,7 @@ For design our software we made a class diagram as shown below:
 ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing.jpg)
 _**fig 1:** image_processing_class_design_
 
-As you can see we use to classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script 
-post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing.
+As you can see we use to classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing. The PostProcessingTest file is used for testing the main code, PostProcessing. The way we call methods from PostProcessing within PostProcessingTest, can be used in other software pieces such as **_point to mairians code_**
 
 ## post_processing_v2.py
 
