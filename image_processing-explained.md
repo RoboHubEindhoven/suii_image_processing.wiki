@@ -11,7 +11,7 @@ _**fig 1:** image_processing_class_design_
 
 As you can see we use to classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing. The PostProcessingTest file is used for testing the main code, PostProcessing. The way we call methods from PostProcessing within PostProcessingTest, can be used in other software pieces such as **_point to mairians code_**
 
-## post_processing_v2.py
+## post_processing_test.py
 
 This python script is only used to use post_processing_v2.py without the need of the rest of the Suii! This makes sure that you can use this piece of software on it's own and is easily integrateble in other systems. 
 
@@ -21,7 +21,10 @@ In the class PostProcessingTest we are only using two methods, __init__ and post
 __init__ is used to call the method postprocessing_test and create a object of type PostProcessing. This type is a method from the python script post_processing_v2.py. 
 
 ### postprocessing_test
-In this method we configure and open the video stream from the BlasterX Senz3D camera. After this we call the three methods from 
-
+In this method we configure and open the video stream from the BlasterX Senz3D camera. After this we call the three methods from the script post_processing_v2.py. The function that are called are:
+* build_center
+* build_view
+* reset_view
+**build_center:** In build_center, you will get a orientation and the rotation of an object. You need to send the name of the object, the ROI, determined by YOLO or hard code yourself, your image, and a true or false. The true or false will enable or disable the code to debug mode. In debug mode the code will display it's result and print the result values. The method build_center returns a true if it succesfully found the orientation and rotation of the requested object.
 
 
