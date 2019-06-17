@@ -27,6 +27,13 @@ In this method we configure and open the video stream from the BlasterX Senz3D c
 * build_view
 * reset_view
 
-**build_center:** In build_center, you will get a orientation and the rotation of an object. You need to send the name of the object, the ROI, determined by YOLO or hard code yourself, your image, and a true or false. The true or false will enable or disable the code to debug mode. In debug mode the code will display it's result and print the result values. The method build_center returns a true if it succesfully found the orientation and rotation of the requested object.
+**build_center:** In build_center, you will get a orientation and the rotation of an object. You need to send the name of the object, the ROI, determined by YOLO or hard code yourself, your image, and a true or false boolean. The true or false will enable or disable debug mode in the code. In debug mode the code will display it's result and print the result values. The method build_center returns a true if it successfully found the orientation and rotation of the requested object.
+
+**build_view:** The data from build_center is stored in a list. This will enable the possibility to call build_center for multiple objects. With build_view you can request the list. The list contains the name of the object, the x and y of the center point of the object in meters and the rotation radians.
+
+**reset_view:** Reset_view will clear the the list created by build_center.
+
+
+
 
 
