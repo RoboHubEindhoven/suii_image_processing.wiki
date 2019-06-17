@@ -7,6 +7,7 @@ In this wiki we are going to explain the code that is used, and the theory behin
 For design our software we made a class diagram as shown below:
 
 ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing.jpg)
+
 _**fig 1:** image_processing_class_design_
 
 As you can see we use to classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing. The PostProcessingTest file is used for testing the main code, PostProcessing. The way we call methods from PostProcessing within PostProcessingTest, can be used in other software pieces such as **_point to mairians code_**
