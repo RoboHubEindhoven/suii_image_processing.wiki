@@ -35,5 +35,19 @@ In this method we configure and open the video stream from the BlasterX Senz3D c
 
 ## post_processing_v2.py
 
-This python script  is the main code for processing images. We are going to explain
+This python script is the main code for processing images. We are going to explain the used methods and some additional theory behind the used functions.
+
+### __init__:
+In the __init__ we define variables which are used throughout the whole code.
+
+### build_center:
+As already discussed, in build_center we get the rotation and orientation of an object. In build_center we are pointing to different methods within the code to filter images, get contours, determine the measurements of the object and the center point, get the rotation and draw and recalculate the results. Build_center will append the resulted data in a list. The data contains object name, x, y and theta. X and y are given in meters, theta in radians.
+
+### build_view:
+This method can be called to return the list containing the data object locations.
+
+### reset_view:
+This method can be called to clear this object list.
+
+
 
