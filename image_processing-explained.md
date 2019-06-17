@@ -35,5 +35,5 @@ In this method we configure and open the video stream from the BlasterX Senz3D c
 
 ## post_processing_v2.py
 
-
+This python script  is the main code for processing images. We are going to explain
 
