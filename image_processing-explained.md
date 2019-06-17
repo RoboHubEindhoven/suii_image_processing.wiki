@@ -57,9 +57,14 @@ In this method we are undistorting, blurring, grayscaling an image. The grayscal
 
 **undistort:** this function will transform the image to compensate for lens distortion, meaning that we can have more accurate result all over the scanned area. Before u can use the undistort function, you need to calibrate the camera. This is explained in **_point to camera_calibration wiki_**. This will output the necessary output matrixes needed to undistort the image. You can find more information about the undistorting an image in [this](https://docs.opencv.org/2.4/modules/imgproc/doc/geometric_transformations.html) link.
 
-**blurring:** Blurring the image is done using a Bilateral filter. This filter reduces unwanted noise in images and can keep the edges fairly sharp. This is ideal in our situation due to the fact that we to find the edges of an object! Reducing the noise in an image is needed to optimize our stability of our vision system. You can find more information about this filter in the [this](https://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html?highlight=bilateralfilter#bilateralfilter) link. Fine tuning the filter setting is done used the **_filter_calibration.py_** file.
+**blurring:** Blurring the image is done using a Bilateral filter. This filter reduces unwanted noise in images and can keep the edges fairly sharp. This is ideal in our situation due to the fact that we to find the edges of an object! Reducing the noise in an image is needed to optimize our stability of our vision system. You can find more information about this filter in the [this](https://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html?highlight=bilateralfilter#bilateralfilter) link. Fine tuning the filter setting is done using the **_filter_calibration.py_** file.
 
+**Grayscaling:** 
+To prepare the blurred image for the canny edge detection, we convert the RGB image to a grayscaled image using the cvtColor function.
 
+**Canny Edge Detection:**
+  
+ For more information about the Canny Edge Detection you can check [this](https://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html) link.
 
 
 
