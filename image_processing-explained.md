@@ -63,8 +63,8 @@ In this method we are undistorting, blurring, grayscaling an image. The grayscal
 To prepare the blurred image for the canny edge detection, we convert the RGB image to a grayscaled image using the cvtColor function.
 
 **Canny Edge Detection:**
-  
- For more information about the Canny Edge Detection you can check [this](https://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html) link.
+
+For more information about the Canny Edge Detection you can check [this](https://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html) link.
 
 
 
