@@ -50,7 +50,7 @@ This method can be called to return the list containing the data object location
 This method can be called to clear this object list.
 
 ### get_filter_vals:
-In this method we are comparing the requested object name with different lists. These lists are created to determine which values will be used for filtering the given image. Due to the fact that we have different colored objects and process an RGB image, different values where necessary to have a stable vision solution. These filter values will be returned.
+In this method we are comparing the requested object name with different lists. These lists are created to determine which values will be used the Bilateral filter and the Canny edge detection. Due to the fact that we have different colored objects and process an RGB image, different values where necessary to have a stable vision solution. These filter values will be returned.
 
 ### filter_img:
 In this method we are undistorting, blurring, grayscaling an image. The grayscaled image will than be used to determine all the edges of the grayscaled image using the canny edge detection. 
@@ -63,8 +63,10 @@ In this method we are undistorting, blurring, grayscaling an image. The grayscal
 To prepare the blurred image for the canny edge detection, we convert the RGB image to a grayscaled image using the cvtColor function.
 
 **Canny Edge Detection:**
+The Canny edge detection enables you to detect the edges of objects in an image using the Canny algorithm. To fine tune the resulted edges you can fill in two threshold values. The smallest value between threshold1 and threshold2 is used for the edge linking. For more information about the Canny Edge Detection you can check [this](https://en.wikipedia.org/wiki/Canny_edge_detector) link.
 
-For more information about the Canny Edge Detection you can check [this](https://docs.opencv.org/3.1.0/da/d22/tutorial_py_canny.html) link.
+
+
 
 
 
