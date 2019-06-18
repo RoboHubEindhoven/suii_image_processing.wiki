@@ -12,7 +12,7 @@ _**fig 1:** image_processing_class_design_
 
 ## How it works
 As you can see we use two classes, PostProcessingTest and PostProcessing. The class PostPorcessingTest is used in the script post_processing_test.py. The class PostProcessing is used in the script post_processing_v2.py. Shown is that the class PostProcessingTest uses methods of the class PostProcessing. The PostProcessingTest file is used for testing the main code, PostProcessing. The way we call methods from PostProcessing within PostProcessingTest, can be used in other software pieces such as **_point to mairians code_**. The result of the post_processing_v2.py will look as followed:
- ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/image_processing.jpg)
+![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/WhatsApp%20Image%202019-06-07%20at%2011.28.57%20AM.jpeg)
 
 ## The codes explained
 We will roughly explain what functions are used in the codes and how they work.
