@@ -66,6 +66,9 @@ To prepare the blurred image for the canny edge detection, we convert the RGB im
 The Canny edge detection enables you to detect the edges of objects in an image using the Canny algorithm. To fine tune the resulted edges you can fill in two threshold values. The smallest value between threshold1 and threshold2 is used for the edge linking. For more information about the Canny Edge Detection you can check [this](https://en.wikipedia.org/wiki/Canny_edge_detector) link.
 
 ### get_contours:
-In this method we are detecting contours from the determined edges. These contours will be returned.
+In this method we are detecting contours from the determined edges. These contours will be returned. For finding contours the function findContours is used. Contours can be described as a curve joining continuous points, having the same color or intensity. This is function is widely used for shape analysis, object detection and recognition. For more information about finding contours you can check [this](https://docs.opencv.org/3.3.1/d4/d73/tutorial_py_contours_begin.html) link.
 
+### get_biggest_rect:
+In this method we are going to find the largest possible rectangle around the determined contour. The center of the rectangle is used for the orientation of the object. We draw a line for determining the rotation of the object. 
+We are also checking, before determining the rectangle, if the center of the contour is withing the given ROI. Doing this we exclude all the found contours outside the ROI. 
 
