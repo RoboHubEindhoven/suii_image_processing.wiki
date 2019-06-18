@@ -53,7 +53,7 @@ This method can be called to clear this object list.
 In this method we are comparing the requested object name with different lists. These lists are created to determine which values will be used the Bilateral filter and the Canny edge detection. Due to the fact that we have different colored objects and process an RGB image, different values where necessary to have a stable vision solution. These filter values will be returned.
 
 ### filter_img:
-In this method we are undistorting, blurring, grayscaling an image. The grayscaled image will than be used to determine all the edges of the grayscaled image using the canny edge detection. 
+In this method we are undistorting, blurring and grayscaling an image. The grayscaled image will than be used to determine all the edges of the grayscaled image using the canny edge detection. The undistorted image and the resulted edges will be returned.
 
 **undistort:** this function will transform the image to compensate for lens distortion, meaning that we can have more accurate result all over the scanned area. Before u can use the undistort function, you need to calibrate the camera. This is explained in **_point to camera_calibration wiki_**. This will output the necessary output matrixes needed to undistort the image. You can find more information about the undistorting an image in [this](https://docs.opencv.org/2.4/modules/imgproc/doc/geometric_transformations.html) link.
 
@@ -65,9 +65,7 @@ To prepare the blurred image for the canny edge detection, we convert the RGB im
 **Canny Edge Detection:**
 The Canny edge detection enables you to detect the edges of objects in an image using the Canny algorithm. To fine tune the resulted edges you can fill in two threshold values. The smallest value between threshold1 and threshold2 is used for the edge linking. For more information about the Canny Edge Detection you can check [this](https://en.wikipedia.org/wiki/Canny_edge_detector) link.
 
-
-
-
-
+### get_contours:
+In this method we are detecting contours from the determined edges. These contours will be returned.
 
 
