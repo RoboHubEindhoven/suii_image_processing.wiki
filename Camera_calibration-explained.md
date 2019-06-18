@@ -24,7 +24,11 @@ The following functions are used: [findChessboardCorner](https://docs.opencv.org
 To test if the process went correctly, we made a test file for plotting the original and undistorted image. The calibrat_img_from_configfile.py loads the created matrices and one image and undistrots it. If the all these files have ran correctly, we can proceed determining the filter values for the scrip **_post_processing_v2.py_**.
 
 ### filter_calibration.py
-This script is used to find the filter values for the **_post_processing_v2.py_** script. These filter values are used for the Bilateral filter and the canny edge_detection. More info about this subject can be found in the **_wiki image processing_**. This file will open a blurred, grayscaled
+This script is used to find the filter values for the **_post_processing_v2.py_** script. These filter values are used for the Bilateral filter and the Canny edge detection. More info about this subject can be found in the **_wiki image processing_**. The file will show the following images:
+
+![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/filter2.png)
+
+Here you can see the slide bars underneath the images. With sliding these you can change the filter setting and directly see the results! This is really useful for fine tuning the filter values. The determined values are later added to the **_post_processing_v2.py_**.
 
 
 
