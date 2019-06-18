@@ -1,4 +1,4 @@
-# Image_processing
+# Image_processing explained
 
 In this wiki we are going to explain the code that is used, and the theory behind the used vision approaches. The actual code can be found on: [image_processing code](https://github.com/RoboHubEindhoven/suii_image_processing/tree/master/src). Image processing only makes use of python scripts. This enables the possibility to integrate this solution en every environment which supports python scripts and we are not depending on using ROS!
 
