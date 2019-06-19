@@ -2,7 +2,7 @@
 
 To measure the accuracy of our vision system we did an test with the UR3. The UR3 moved in a crossed pattern above an object and scanned at 40 stopping points within the cross pattern. The scanning is done using the **_post_processing_test_measuring_precision.py_** and the **_post_processing_v2_measuring_precision.py_** script in the camera_accuracy_test package. The image below shows how our test looked like:
 
-[](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/accuracy_test.png)
+![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/accuracy_test.png)
 
 How the package works will be shown **__**. 
 
