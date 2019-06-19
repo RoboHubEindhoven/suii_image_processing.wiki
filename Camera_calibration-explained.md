@@ -7,7 +7,7 @@ This folder is used for calibrating the camera and determining filter settings f
 * filter_calibration.py
 
 ## How it works
-Camera's can have distortion in their images. The biggest distortions are radial and tangential distorion. Radial distortions cause straight lines to curve as we move away from the center of the object. The tangential distortion is caused by a lens that is not perfectly parallel aligned to the image plane, causing the image look nearer than expected. To compensate these distortion we use the undistort function from OpenCV. For more information about distortion and how to solve this, you can check out [this](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html#goal) link.
+Camera's can have distortion in their images. The biggest distortions are radial and tangential distorions. Radial distortions cause straight lines to curve as we move away from the center of the object. The tangential distortion is caused by a lens that is not perfectly parallel aligned to the image plane, causing the image look nearer than expected. To compensate these distortion we use the undistort function from OpenCV. In this wiki page we are going to show how we solved this problem and explain which codes we used for this. For more information about distortion and how to solve this, you can check out [this](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html#goal) link.
 
 ## How to use
 
@@ -24,7 +24,7 @@ The following functions are used: [findChessboardCorner](https://docs.opencv.org
 To test if the process went correctly, we made a test file for plotting the original and undistorted image. The calibrat_img_from_configfile.py loads the created matrices and one image and undistrots it. If the all these files have ran correctly, we can proceed determining the filter values for the scrip **_post_processing_v2.py_**.
 
 ### filter_calibration.py
-This script is used to find the filter values for the **_post_processing_v2.py_** script. These filter values are used for the Bilateral filter and the Canny edge detection. More info about this subject can be found in the **_wiki image processing_**. The file will show the following images:
+The filter_calibration.py script is used to find the filter values for the **_post_processing_v2.py_** script. These filter values are used for the Bilateral filter and the Canny edge detection. More info about this subject can be found in the **_wiki image processing_**. The file will show the following images:
 
 ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/filter2.png)
 
