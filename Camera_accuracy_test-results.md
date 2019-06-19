@@ -21,3 +21,7 @@ As we can see 68.2 percent deviation is represented as σ. For a deviation of 95
 ## Results
 
 For the results will will show for every used RoboCup object a 2d plot of the scanned center points and give the calculate second deviation. 
+
+
+
+## Conclusion
