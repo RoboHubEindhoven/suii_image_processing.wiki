@@ -17,3 +17,7 @@ As you can see accuracy in x and y direction is differently. To accuracy value w
  ![](https://en.wikipedia.org/wiki/Standard_deviation#/media/File:Standard_deviation_diagram.svg)
 
 As we can see 68.2 percent deviation is represented as σ. For a deviation of 95.4 percent we are going to find 2σ. This is meaning that 95 percent of the measurements are between the +/- outcome value around the mean. This value will be given for the x and y accuracy of the system. You can find more information about deviations [here](https://en.wikipedia.org/wiki/Standard_deviation).
+
+## Results
+
+For the results will will show for every used RoboCup object a 2d plot of the scanned center points and give the calculate second deviation. 
