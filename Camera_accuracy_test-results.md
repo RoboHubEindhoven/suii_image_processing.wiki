@@ -12,4 +12,8 @@ To determine the precsion we plodded our tf x and y values.
 
 ![](https://github.com/RoboHubEindhoven/suii_image_processing/blob/master/images/distance_tube_result.png)
 
-As you can see accuracy in x and y direction is differently. To accuracy value we calculate a standard diviation of 2 sigma. 
+As you can see accuracy in x and y direction is differently. To accuracy value we calculate a standard diviation. Standard deviation is a measure of how spread the data is, meaning the amount of variation of a set of data around the mean. Standard deviation is expressed with the symbol σ. To visualize the sigma we show an example plot below:
+
+ ![](https://en.wikipedia.org/wiki/Standard_deviation#/media/File:Standard_deviation_diagram.svg)
+
+As we can see 68.2 percent deviation is represented as σ. For a deviation of 95.4 percent we are going to find 2σ. This is meaning that 95 percent of the measurements are between the +/- outcome value around the mean. This value will be given for the x and y accuracy of the system.
